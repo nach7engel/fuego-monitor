@@ -1,97 +1,104 @@
 #!/usr/bin/env python3
-"""Diagnóstico de fuentes para AshWatch Fuego (solo lectura: no envía avisos).
+"""Diagnóstico de fuentes para AshWatch Fuego - versión 2 (solo lectura: no envía avisos).
 
-1) Página ASHTAM de COCESNA (AISWEB): ¿trae los datos en el HTML o los pide
-   aparte (JavaScript)? Si los pide aparte, muestra las direcciones candidatas.
-2) Página del Advisory de FUEGO en el VAAC Washington: confirma que se lee
-   y muestra el texto del advisory.
+1) COCESNA AISWEB: muestra cómo ashtam.js arma la consulta y prueba las API
+   api/ashtam/getall y api/parametro/getall (formato de los datos y si aparece FUEGO).
+2) VAAC Washington - FUEGO: imprime el texto COMPLETO del advisory vigente.
 
 Todo sale en el registro de la ejecución (Actions > Diagnóstico fuentes Fuego).
 """
+import json
 import re
-from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
 
-ASHTAM_URL = "https://apps.cocesna.org/AisWeb/pages/aisweb/ashtam.jsp"
+BASE = "https://apps.cocesna.org/AisWeb/"
+PAGE = BASE + "pages/aisweb/ashtam.jsp"
+JS = BASE + "js/ashtam.js"
+APIS = [BASE + "api/parametro/getall", BASE + "api/ashtam/getall"]
 ADVISORY_URL = "https://www.ospo.noaa.gov/products/atmosphere/vaac/volcanoes/FUEGO.html"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
            "Accept-Language": "es-GT,es;q=0.9,en;q=0.8"}
-# Textos que suelen delatar de dónde se cargan los datos
-HINT = re.compile(r"""["']([^"'\s]*(?:\.json|\.do|\.action|\.jsp|/rest/|/api/|[Ss]ervlet|"""
-                  r"""[Aa]shtam|ASHTAM|[Nn]otam|NOTAM)[^"'\s]*)["']""")
-CALL = re.compile(r"(ajax\s*\(|fetch\s*\(|XMLHttpRequest|\$\.(?:get|post|getJSON)\s*\(|"
-                  r"url\s*:|DataTable\s*\(|PrimeFaces|javax\.faces)", re.I)
+KEYS = re.compile(r"apiBaseURL|apiURL|getall|getbycode|ashtamInterval|firurl|"
+                  r"columns|\"data\"\s*:|data\s*:|dataSrc|type\s*:|method\s*:|headers", re.I)
 
 
-def get(url):
-    r = requests.get(url, headers=HEADERS, timeout=60)
-    print(f"  HTTP {r.status_code} | {len(r.content)} bytes | {r.headers.get('content-type')}")
-    return r
+def js_context(s):
+    """Líneas de ashtam.js donde se arma la consulta (con 4 líneas de contexto)."""
+    print("\n--- ashtam.js: cómo se arma la consulta ---")
+    lines = requests.get(JS, headers={**HEADERS, "Referer": PAGE}, timeout=60).text.splitlines() \
+        if s is None else s.get(JS, headers={"Referer": PAGE}, timeout=60).text.splitlines()
+    shown, out = set(), 0
+    for i, l in enumerate(lines):
+        if KEYS.search(l) and "English.json" not in l:
+            for j in range(max(0, i - 4), min(len(lines), i + 5)):
+                if j not in shown:
+                    shown.add(j)
+                    print(f"{j + 1:5d}: {lines[j][:200]}")
+                    out += 1
+            print("      ...")
+        if out > 450:
+            print("      (corto aquí)")
+            break
 
 
-def show_calls(code, label, limit=40):
-    lines = [l.strip() for l in code.splitlines() if CALL.search(l)]
-    print(f"  {label}: {len(lines)} líneas con llamadas de datos")
-    for l in lines[:limit]:
-        print("    >", l[:220])
-    hints = sorted(set(HINT.findall(code)))
-    if hints:
-        print(f"  {label}: direcciones candidatas")
-        for h in hints[:60]:
-            print("    *", h)
+def show_json(data):
+    if isinstance(data, dict):
+        print("  Objeto con claves:", list(data.keys())[:30])
+        for k in ("data", "aaData", "result", "items", "lista"):
+            if isinstance(data.get(k), list):
+                data = data[k]
+                print(f"  -> uso la lista en '{k}'")
+                break
+    if isinstance(data, list):
+        print(f"  Lista con {len(data)} registros")
+        if data and isinstance(data[0], dict):
+            print("  Campos del primer registro:", list(data[0].keys()))
+        for i, r in enumerate(data[:3]):
+            print(f"  Registro {i + 1}:", json.dumps(r, ensure_ascii=False)[:1500])
+        fuego = [r for r in data if "FUEGO" in json.dumps(r, ensure_ascii=False).upper()]
+        print(f"  Registros que mencionan FUEGO: {len(fuego)}")
+        for r in fuego[:3]:
+            print("  FUEGO:", json.dumps(r, ensure_ascii=False)[:3000])
+    else:
+        print("  Contenido:", json.dumps(data, ensure_ascii=False)[:3000])
 
 
 def cocesna():
-    print("\n=== 1) COCESNA AISWEB - ASHTAM ===")
-    print(" ", ASHTAM_URL)
-    r = get(ASHTAM_URL)
-    html = r.text
-    soup = BeautifulSoup(html, "html.parser")
-    print("  Cookies de sesión:", list(r.cookies.keys()) or "ninguna")
-    for f in soup.find_all("form"):
-        print(f"  FORM id={f.get('id')} method={f.get('method')} action={f.get('action')}")
-    rows = soup.select("table tr")
-    print(f"  Filas de tabla en el HTML: {len(rows)}")
-    for tr in rows[:20]:
-        cells = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
-        print("    |", " | ".join(cells)[:300])
-    text = soup.get_text("\n", strip=True)
-    print("  Veces que aparece FUEGO en el texto:", text.upper().count("FUEGO"))
-    show_calls(html, "HTML")
-    host = urlparse(ASHTAM_URL).netloc
-    for i, s in enumerate(soup.find_all("script")):
-        src = s.get("src")
-        if not src:
-            if CALL.search(s.get_text() or ""):
-                print(f"\n  --- script en línea #{i} (primeros 3000 caracteres) ---")
-                print(s.get_text()[:3000])
-            continue
-        js = urljoin(ASHTAM_URL, src)
-        print("\n  JS:", js)
-        if urlparse(js).netloc != host:
-            print("    (de otro sitio: librería externa, se omite)")
-            continue
+    print("\n=== 1) COCESNA AISWEB - API ===")
+    s = requests.Session()
+    s.headers.update(HEADERS)
+    r = s.get(PAGE, timeout=60)
+    print(f"  Página: HTTP {r.status_code} | cookies: {list(s.cookies.keys())}")
+    try:
+        js_context(s)
+    except Exception as e:
+        print("  ashtam.js ERROR ->", repr(e))
+    for url in APIS:
+        print("\n  API:", url)
         try:
-            show_calls(get(js).text, "JS")
+            a = s.get(url, timeout=60, headers={"Referer": PAGE, "X-Requested-With": "XMLHttpRequest",
+                                                 "Accept": "application/json, text/javascript, */*; q=0.01"})
+            print(f"  HTTP {a.status_code} | {len(a.content)} bytes | {a.headers.get('content-type')}")
+            try:
+                show_json(a.json())
+            except ValueError:
+                print("  No es JSON. Primeros 2000 caracteres:")
+                print(a.text[:2000])
         except Exception as e:
-            print("    ERROR ->", repr(e))
-    print("\n  ----- HTML (primeros 8000 caracteres) -----")
-    print(html[:8000])
+            print("  ERROR ->", repr(e))
 
 
 def vaac():
-    print("\n=== 2) VAAC WASHINGTON - FUEGO ===")
-    print(" ", ADVISORY_URL)
-    r = get(ADVISORY_URL)
+    print("\n=== 2) VAAC WASHINGTON - FUEGO (texto completo) ===")
+    r = requests.get(ADVISORY_URL, headers=HEADERS, timeout=60)
+    print(f"  HTTP {r.status_code}")
     text = BeautifulSoup(r.text, "html.parser").get_text("\n", strip=True)
-    keys = ("DTG:", "VOLCANO:", "PSN:", "AREA:", "SOURCE ELEV", "ADVISORY NR", "ERUPTION",
-            "OBS VA", "EST VA", "FCST VA", "RMK", "NXT ADVISORY")
-    for l in text.splitlines():
-        if l.upper().startswith(keys) or "FVXX" in l:
-            print("   ", l[:300])
+    print("  ¿La página trae el encabezado 'VA ADVISORY'?:", "VA ADVISORY" in text)
+    m = re.search(r"(?:FVXX\S*[^\n]*\n)?(?:VA ADVISORY[^\n]*\n)?DTG:.*?NXT ADVISORY:[^\n]*", text, re.S)
+    print(m.group(0) if m else "  No encontré el bloque DTG: ... NXT ADVISORY")
 
 
 if __name__ == "__main__":
