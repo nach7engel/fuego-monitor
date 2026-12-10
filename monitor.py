@@ -27,7 +27,14 @@ APP_NAME, VERSION, AUTHOR = "AshWatch Fuego", "1.1.0 (Beta)", "Dispatch Standard
 FOOT_GRAPH = f"By {AUTHOR} © 2026\n{APP_NAME}\nVersion {VERSION}"
 FOOT_TXT = f"{APP_NAME} v{VERSION} | By {AUTHOR} © 2026"
 NTFY_SERVER = os.getenv("NTFY_SERVER", "https://ntfy.sh")
-NTFY_TOPIC = os.getenv("NTFY_TOPIC", "")
+def _topic(v):
+    """Tema de ntfy limpio: sin espacios ni saltos de línea; si pegaron la URL completa
+    (https://ntfy.sh/mi-tema) se usa solo el nombre del tema."""
+    v = (v or "").strip().strip('"').strip("'").rstrip("/")
+    return v.rsplit("/", 1)[-1] if "/" in v else v
+
+
+NTFY_TOPIC = _topic(os.getenv("NTFY_TOPIC", ""))
 FORCE = os.getenv("FORCE", "").lower() in ("1", "true", "yes")
 STATE = Path("state/last.json")
 NO_BASEMAP = False  # True: mapa sin costas/fronteras (si falla la descarga del fondo)
@@ -446,6 +453,16 @@ def make_map(block, path, adv=None):
                 ax.set_extent(new, crs=kw["transform"])
             else:
                 ax.set_xlim(new[0], new[1]); ax.set_ylim(new[2], new[3])
+    # Etiquetas cuyo punto queda fuera del encuadre: no se dibujan (si no, el recorte automático
+    # de la imagen estira el lienzo para incluirlas y el mapa queda con un gran espacio en blanco)
+    if kw:
+        ex0, ex1, ey0, ey1 = ax.get_extent(crs=kw["transform"])
+    else:
+        (ex0, ex1), (ey0, ey1) = ax.get_xlim(), ax.get_ylim()
+    for t in list(ax.texts):
+        px, py = t.xy if hasattr(t, "xy") else t.get_position()
+        if not (ex0 <= px <= ex1 and ey0 <= py <= ey1):
+            t.set_visible(False)
     try:
         proc_mod.badges(ax, pres, xc, leg, avoid=[(x["lat"], x["lon"]) for x in apts] + volcano[:1],
                         avoid_areas=[poly] + [L["poly"] for L in layers] + [z["_poly"] for z in zones])
@@ -475,6 +492,13 @@ def cut_bytes(text, n=3990):
     return b[:room].decode("utf-8", "ignore") + "…" + tail
 
 
+def _ntfy_check(r):
+    """Si ntfy rechaza el envío, deja en el registro el motivo exacto que responde."""
+    if r.status_code >= 400:
+        print(f"ntfy respondió {r.status_code}: {r.text[:300]}")
+    r.raise_for_status()
+
+
 def ntfy_text(title, message, click, repo_url=None):
     r = requests.post(NTFY_SERVER, timeout=30, json={
         "topic": NTFY_TOPIC, "title": title, "message": cut_bytes(message),
@@ -482,7 +506,7 @@ def ntfy_text(title, message, click, repo_url=None):
         "actions": [{"action": "view", "label": "Ver ASHTAM", "url": URL},
                     {"action": "view", "label": "Advisory", "url": ADVISORY_URL}]
                    + ([{"action": "view", "label": "Repositorio", "url": repo_url}] if repo_url else [])})
-    r.raise_for_status()
+    _ntfy_check(r)
 
 
 def ntfy_image(path, caption):
@@ -491,7 +515,7 @@ def ntfy_image(path, caption):
                          headers={"Filename": "ashtam.png", "Priority": "high",
                                   "Title": "Mapa de la restriccion",
                                   "Message": caption.encode("ascii", "ignore").decode()})
-    r.raise_for_status()
+    _ntfy_check(r)
 
 
 def send_email(subject, body, images):
@@ -568,6 +592,9 @@ def advisory_section(adv, label, blocks):
 def main():
     if not NTFY_TOPIC:
         sys.exit("Falta el secret NTFY_TOPIC")
+    if not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", NTFY_TOPIC):
+        print("AVISO: NTFY_TOPIC tiene caracteres no válidos para ntfy (solo letras sin tilde, números, - y _;"
+              f" máximo 64). Largo actual: {len(NTFY_TOPIC)}.")
     STATE.parent.mkdir(exist_ok=True)
 
     # 1) ASHTAM (Aerocivil) y 2) Advisory (VAAC Washington): lecturas independientes
