@@ -1,0 +1,51 @@
+{
+ "_formato": "Cada zona: kind (CTR/ATZ), icao, name, class, lower, upper, elev_ft (elevación del aeródromo, para pasar AGL a AMSL aprox.) y geometría 'poly' [[lat,lon],...] o 'circle' {lat, lon, nm}.",
+ "fuente": "ENR 2.2 Guatemala - eAIP Centroamérica NON AIRAC AMDT 61/26 (vigente 26 NOV 2026)",
+ "ctr": [
+  {
+   "kind": "CTR",
+   "icao": "MGGT",
+   "name": "LA AURORA",
+   "class": "C",
+   "lower": "GND",
+   "upper": "3000 FT AGL",
+   "elev_ft": 4952,
+   "circle": {
+    "lat": 14.5833333,
+    "lon": -90.5275,
+    "nm": 12.0
+   },
+   "fuente": "ENR 2.2 Guatemala (143500.00N 0903139.00W, 12 NM)"
+  },
+  {
+   "kind": "ATZ",
+   "icao": "MGGT",
+   "name": "LA AURORA",
+   "class": "C",
+   "lower": "GND",
+   "upper": "3500 FT AGL",
+   "elev_ft": 4952,
+   "circle": {
+    "lat": 14.5833333,
+    "lon": -90.5275,
+    "nm": 5.0
+   },
+   "fuente": "ENR 2.2 Guatemala (143500.00N 0903139.00W, 5 NM)"
+  },
+  {
+   "kind": "ATZ",
+   "icao": "MGRT",
+   "name": "RETALHULEU",
+   "class": "G",
+   "lower": "GND",
+   "upper": "2000 FT AGL",
+   "elev_ft": null,
+   "circle": {
+    "lat": 14.5216667,
+    "lon": -91.6966667,
+    "nm": 5.0
+   },
+   "fuente": "ENR 2.2 Guatemala (143118N 0914148W, 5 NM)"
+  }
+ ]
+}

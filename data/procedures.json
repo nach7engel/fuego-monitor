@@ -1,0 +1,3350 @@
+{
+ "_formato": "Procedimientos RNAV/RNP de MGGT. wpt: 'ddmmss.ssssN dddmmss.ssssW' de las listas de waypoints y centros de arco del AIP. legs: from/to, type TF (por defecto) o RF (center + turn L/R), alt [mín, máx] en FT AMSL (máx null = sin tope: SID y frustrada suben desde ahí). STAR/APP: altitudes publicadas en la tabla de codificación, interpoladas entre puntos. SID: gradiente mínimo publicado (RWY 02: 4.1% hasta 5300 ft y luego 3.3%; RWY 20: 3.3% estándar). Frustrada: 2.5% publicado hasta 8500 ft. missed: se evalúa siempre, se dibuja solo si está afectada.",
+ "fuente": "AD 2 MGGT (tablas de codificación y listas de waypoints de las cartas SID, STAR e IAC RNP) - eAIP Centroamérica NON AIRAC AMDT 61/26 (vigente 26 NOV 2026)",
+ "airports": [
+  {
+   "icao": "MGGT",
+   "name": "LA AURORA",
+   "arp": "143500.0000N 0903139.0000W",
+   "elev_ft": 4952,
+   "runways": [
+    {
+     "id": "02/20",
+     "ends": {
+      "02": "143413.4296N 0903153.8064W",
+      "20": "143539.3160N 0903126.1902W"
+     }
+    }
+   ],
+   "wpt": {
+    "ASOKU": "160436.0001N 0912255.9999W",
+    "AUR": "143417.9101N 0903158.4900W",
+    "BOLPO": "145938.3500N 0902525.9702W",
+    "DESNI": "145922.4002N 0902348.0001W",
+    "EMENU": "155509.5002N 0894739.5002W",
+    "ENALO": "150135.9699N 0891300.9998W",
+    "EPRIM": "145821.3301N 0902111.8699W",
+    "GABEN": "154238.7961N 0915644.1600W",
+    "GT021": "144414.8200N 0903033.8299W",
+    "GT022": "144311.8898N 0902711.7000W",
+    "GT502": "143120.9129N 0903249.2569W",
+    "GT503": "142937.9270N 0903545.8041W",
+    "GT504": "143102.4960N 0903737.1190W",
+    "GT506": "143235.6179N 0903843.4220W",
+    "GT508": "143342.4372N 0904020.0291W",
+    "GT510": "143807.4220N 0904954.9620W",
+    "GT512": "143901.8191N 0905252.9640W",
+    "GT514": "143949.1828N 0905742.6301W",
+    "GT516": "143253.5132N 0903743.5709W",
+    "GT518": "144223.1811N 0911328.9740W",
+    "GT520": "144025.5202N 0912247.1529W",
+    "GT522": "141233.8738N 0900720.9320W",
+    "GT524": "143833.3571N 0913237.4060W",
+    "GT526": "142535.9648N 0903030.9510W",
+    "GT528": "144128.0349N 0903447.5529W",
+    "GT530": "144245.2999N 0903428.2040W",
+    "GT532": "144807.9819N 0903532.4629W",
+    "GT533": "140920.3429N 0902440.3240W",
+    "GT534": "145049.5532N 0903808.8289W",
+    "GT536": "142609.4931N 0903653.6350W",
+    "GT538": "150235.5031N 0905552.5241W",
+    "GT542": "144707.1880N 0903345.7268W",
+    "GT544": "145626.9711N 0893454.8648W",
+    "GT548": "145637.6552N 0904046.2641W",
+    "GT550": "144259.8921N 0903404.6679W",
+    "GT552": "144504.5630N 0903249.3620W",
+    "GT554": "151658.1239N 0905319.6940W",
+    "GT555": "152837.3501N 0900624.5318W",
+    "GT558": "145603.4080N 0903218.6652W",
+    "GT560": "142456.4811N 0902803.3510W",
+    "GT562": "142445.7409N 0901439.6848W",
+    "GT564": "142440.2131N 0900806.7200W",
+    "GT566": "153537.7729N 0902551.6590W",
+    "GT568": "142942.8021N 0895901.1141W",
+    "GT570": "142419.4350N 0902814.6370W",
+    "GT572": "145110.8742N 0894620.3869W",
+    "GT573": "145458.6739N 0894108.1982W",
+    "GT574": "145719.9620N 0902524.5770W",
+    "GT576": "142014.9420N 0902059.5810W",
+    "GT577": "152218.3839N 0905637.8751W",
+    "GT578": "141648.2689N 0902408.2811W",
+    "GT580": "142439.3322N 0904210.1621W",
+    "GT582": "142438.9999N 0905441.1052W",
+    "GT584": "142537.0639N 0905933.2059W",
+    "GT586": "143624.1160N 0912533.9190W",
+    "GT588": "150742.8729N 0910336.9202W",
+    "GT590": "144640.9480N 0902753.2400W",
+    "GT592": "144633.6968N 0903741.7979W",
+    "GT599": "144056.4989N 0914422.3969W",
+    "GT602": "144141.5838N 0902929.6408W",
+    "GT606": "144412.5048N 0902933.0310W",
+    "GT608": "144606.9251N 0903104.0980W",
+    "GT610": "144646.9801N 0903345.3290W",
+    "GT612": "144540.3819N 0904503.0661W",
+    "GT614": "144439.3601N 0905519.0898W",
+    "GT616": "144408.2100N 0902842.4358W",
+    "GT618": "144229.3872N 0911655.8210W",
+    "GT620": "144833.1549N 0903443.7722W",
+    "GT622": "145135.3200N 0903740.0598W",
+    "GT624": "145742.1409N 0902420.0610W",
+    "GT626": "144339.5659N 0902754.0068W",
+    "GT628": "150051.8641N 0902318.8189W",
+    "GT630": "150916.9949N 0902307.9919W",
+    "GT632": "152107.2889N 0902624.6379W",
+    "GT634": "152928.8089N 0902651.9608W",
+    "GT638": "150325.7839N 0902142.9502W",
+    "GT640": "144403.2471N 0902654.8729W",
+    "GT642": "144627.5779N 0901653.6858W",
+    "GT644": "144023.8199N 0902226.7820W",
+    "GT646": "143214.7260N 0902301.8920W",
+    "GT648": "142744.2238N 0902321.2921W",
+    "GT650": "150239.4541N 0904429.3161W",
+    "GT652": "141850.9760N 0901830.3210W",
+    "GT688": "151823.1620N 0911946.8181W",
+    "GT690": "142509.9980N 0902930.1639W",
+    "GT692": "142433.9570N 0902732.1700W",
+    "GT694": "141752.2398N 0902316.8911W",
+    "GT696": "140124.2339N 0902557.8291W",
+    "GT698": "140301.5869N 0901934.7542W",
+    "GT702": "143623.5040N 0903111.9798W",
+    "GT704": "143711.0489N 0903111.1112W",
+    "GT706": "143809.1561N 0903127.4951W",
+    "GT708": "144140.4880N 0903137.6388W",
+    "GT710": "144239.8300N 0903126.8889W",
+    "GT712": "144431.8660N 0903045.4219W",
+    "GT722": "145819.3559N 0902241.3782W",
+    "GT724": "153035.9550N 0900343.7821W",
+    "GT730": "144708.1971N 0903221.0761W",
+    "GT732": "145057.5498N 0903449.7590W",
+    "GT734": "145901.6480N 0904003.9320W",
+    "GT736": "151833.1492N 0905246.1932W",
+    "GT738": "152429.5441N 0905638.6520W",
+    "GT740": "144900.4710N 0903413.0051W",
+    "GT742": "145249.4170N 0904002.3581W",
+    "GT744": "150408.6390N 0905721.3541W",
+    "GT746": "150910.8338N 0910504.8610W",
+    "GT748": "152054.9150N 0912307.8029W",
+    "GT750": "145004.9409N 0903807.4152W",
+    "GT752": "145001.1378N 0903940.2491W",
+    "GT754": "144825.3840N 0911718.9128W",
+    "GT776": "145829.2670N 0902834.6688W",
+    "GT778": "151219.9760N 0902603.6308W",
+    "GT780": "151423.1151N 0902544.5778W",
+    "GT782": "153917.9860N 0902233.3862W",
+    "GT784": "144337.4948N 0902810.1219W",
+    "GT786": "143346.1250N 0902225.6681W",
+    "GT788": "142919.2620N 0902057.7450W",
+    "GT790": "145034.5559N 0903000.8309W",
+    "GT796": "143923.7089N 0902231.0991W",
+    "GT800": "143101.3508N 0903255.5428W",
+    "GT802": "142741.6329N 0903148.3010W",
+    "GT804": "142624.9371N 0903001.1520W",
+    "GT805": "142532.6060N 0902810.5110W",
+    "GT806": "142557.8420N 0902403.0600W",
+    "GT808": "142839.7409N 0902127.8348W",
+    "GT810": "143033.9530N 0902100.0518W",
+    "GT812": "143352.5571N 0902154.4252W",
+    "GT814": "143523.5118N 0902324.6109W",
+    "GT816": "143621.7868N 0902605.9539W",
+    "GT818": "142544.2340N 0903123.6662W",
+    "GT820": "141709.1680N 0902118.2390W",
+    "GT822": "143758.1941N 0900014.8100W",
+    "GT824": "145045.4380N 0901134.2398W",
+    "GT826": "145037.2919N 0901952.3060W",
+    "GT828": "152242.5510N 0901803.4780W",
+    "GT830": "145546.0319N 0903631.9568W",
+    "GT831": "144946.6021N 0904433.1170W",
+    "GT832": "152301.3420N 0913346.8878W",
+    "GT833": "152433.1679N 0913547.0699W",
+    "GT834": "143826.4610N 0904739.2032W",
+    "GT835": "144112.1290N 0911651.3412W",
+    "GT836": "142432.4400N 0904204.0270W",
+    "GT838": "142439.0251N 0905448.0020W",
+    "GT840": "142510.1251N 0905817.2031W",
+    "GTC01": "143648.7120N 0903234.6549W",
+    "GTC02": "144016.6372N 0902329.9800W",
+    "GTC03": "143205.9060N 0903516.8428W",
+    "GTC04": "142842.9121N 0904245.6480W",
+    "GTC05": "142808.1502N 0905445.7538W",
+    "GTC06": "143000.1879N 0911536.0050W",
+    "GTC07": "145050.6209N 0912958.9808W",
+    "GTC08": "144400.3008N 0904237.4710W",
+    "GTC09": "142952.4378N 0902759.3330W",
+    "GTC10": "144038.5028N 0902602.9018W",
+    "GTC11": "143855.5050N 0902657.8152W",
+    "GTC12": "144710.2991N 0893910.9890W",
+    "GTC13": "143442.7300N 0900757.6440W",
+    "GTC14": "140218.8110N 0914022.9260W",
+    "GTC15": "143642.0970N 0905441.7780W",
+    "GTC16": "143411.7851N 0904210.1621W",
+    "GTC17": "141721.6971N 0903221.4170W",
+    "GTC18": "144811.0092N 0903248.7388W",
+    "GTC20": "144252.1240N 0903321.0629W",
+    "GTC21": "145635.2460N 0902904.5830W",
+    "GTC22": "150522.0088N 0903806.3971W",
+    "GTC23": "152619.3279N 0900624.8641W",
+    "GTC24": "144925.9972N 0895719.6751W",
+    "GTC27": "142704.3279N 0901338.1360W",
+    "GTC28": "143007.3271N 0902958.4650W",
+    "GTC29": "143052.0070N 0902639.7399W",
+    "GTC30": "142931.2911N 0902800.4260W",
+    "GTC33": "143346.7921N 0904158.7310W",
+    "GTC34": "141848.9499N 0902923.0809W",
+    "GTC35": "144139.0689N 0902533.2990W",
+    "GTC36": "144345.6589N 0903751.0229W",
+    "GTC37": "151915.7710N 0910649.1260W",
+    "GTC41": "144341.7569N 0904309.2708W",
+    "GTC42": "143919.4990N 0902704.1519W",
+    "GTC43": "143353.5291N 0901410.7851W",
+    "GTC44": "140051.1200N 0902224.4920W",
+    "GTC45": "153931.7970N 0912158.9270W",
+    "IMASO": "144602.0482N 0920938.0459W",
+    "KAPAN": "140308.6602N 0895159.9699W",
+    "KATAS": "144937.8599N 0902618.6500W",
+    "KEBIS": "160505.3999N 0901936.9001W",
+    "LISDO": "150021.9899N 0902816.3801W",
+    "MAVAL": "165504.0400N 0901247.0099W",
+    "MISOM": "170033.7702N 0891106.7999W",
+    "OBRAS": "135747.9999N 0895837.9999W",
+    "OMAMA": "160300.0000N 0900700.1200W",
+    "RW02": "143413.4288N 0903153.8061W",
+    "RW20": "143539.3180N 0903126.1901W",
+    "SEKES": "145737.1002N 0901926.0501W",
+    "TIKIS": "164324.0100N 0892031.9700W"
+   },
+   "procedures": [
+    {
+     "id": "SID_OBRAS2A",
+     "kind": "SID",
+     "name": "OBRAS 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 02 ZOOM B1",
+     "roles": {
+      "OBRAS": ""
+     },
+     "legs": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT704",
+       "alt": [
+        5473,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC01",
+       "turn": "L"
+      },
+      {
+       "from": "GT704",
+       "to": "GT706",
+       "alt": [
+        5634,
+        null
+       ]
+      },
+      {
+       "from": "GT706",
+       "to": "GT784",
+       "alt": [
+        5834,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC42",
+       "turn": "R"
+      },
+      {
+       "from": "GT784",
+       "to": "GT796",
+       "alt": [
+        7245,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC42",
+       "turn": "R"
+      },
+      {
+       "from": "GT796",
+       "to": "GT786",
+       "alt": [
+        8836,
+        null
+       ]
+      },
+      {
+       "from": "GT786",
+       "to": "GT788",
+       "alt": [
+        9960,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC43",
+       "turn": "L"
+      },
+      {
+       "from": "GT788",
+       "to": "OBRAS",
+       "alt": [
+        10906,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_ENALO2A",
+     "kind": "SID",
+     "name": "ENALO 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 02 ZOOM B1",
+     "roles": {
+      "ENALO": ""
+     },
+     "legs": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT704",
+       "alt": [
+        5473,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC01",
+       "turn": "L"
+      },
+      {
+       "from": "GT704",
+       "to": "GT706",
+       "alt": [
+        5634,
+        null
+       ]
+      },
+      {
+       "from": "GT706",
+       "to": "GT784",
+       "alt": [
+        5834,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC42",
+       "turn": "R"
+      },
+      {
+       "from": "GT784",
+       "to": "ENALO",
+       "alt": [
+        7245,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_IMASO2A",
+     "kind": "SID",
+     "name": "IMASO 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 02 ZOOM B2",
+     "roles": {
+      "IMASO": ""
+     },
+     "legs": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT704",
+       "alt": [
+        5473,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC01",
+       "turn": "L"
+      },
+      {
+       "from": "GT704",
+       "to": "GT706",
+       "alt": [
+        5634,
+        null
+       ]
+      },
+      {
+       "from": "GT706",
+       "to": "GT708",
+       "alt": [
+        5834,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC02",
+       "turn": "R"
+      },
+      {
+       "from": "GT708",
+       "to": "GT710",
+       "alt": [
+        6544,
+        null
+       ]
+      },
+      {
+       "from": "GT710",
+       "to": "GT730",
+       "alt": [
+        6745,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC36",
+       "turn": "L"
+      },
+      {
+       "from": "GT730",
+       "to": "GT740",
+       "alt": [
+        7676,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC36",
+       "turn": "L"
+      },
+      {
+       "from": "GT740",
+       "to": "GT750",
+       "alt": [
+        8200,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC36",
+       "turn": "L"
+      },
+      {
+       "from": "GT750",
+       "to": "GT752",
+       "alt": [
+        9002,
+        null
+       ]
+      },
+      {
+       "from": "GT752",
+       "to": "GT754",
+       "alt": [
+        9303,
+        null
+       ]
+      },
+      {
+       "from": "GT754",
+       "to": "IMASO",
+       "alt": [
+        16621,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_TIKIS2A",
+     "kind": "SID",
+     "name": "TIKIS 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 02 ZOOM B3",
+     "roles": {
+      "TIKIS": ""
+     },
+     "legs": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT704",
+       "alt": [
+        5473,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC01",
+       "turn": "L"
+      },
+      {
+       "from": "GT704",
+       "to": "GT706",
+       "alt": [
+        5634,
+        null
+       ]
+      },
+      {
+       "from": "GT706",
+       "to": "GT708",
+       "alt": [
+        5834,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC02",
+       "turn": "R"
+      },
+      {
+       "from": "GT708",
+       "to": "GT710",
+       "alt": [
+        6544,
+        null
+       ]
+      },
+      {
+       "from": "GT710",
+       "to": "GT712",
+       "alt": [
+        6745,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC35",
+       "turn": "R"
+      },
+      {
+       "from": "GT712",
+       "to": "GT722",
+       "alt": [
+        7143,
+        null
+       ]
+      },
+      {
+       "from": "GT722",
+       "to": "GT724",
+       "alt": [
+        10311,
+        null
+       ]
+      },
+      {
+       "from": "GT724",
+       "to": "TIKIS",
+       "alt": [
+        17730,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_GABEN2A",
+     "kind": "SID",
+     "name": "GABEN 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 02 ZOOM B4",
+     "roles": {
+      "GABEN": ""
+     },
+     "legs": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT704",
+       "alt": [
+        5473,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC01",
+       "turn": "L"
+      },
+      {
+       "from": "GT704",
+       "to": "GT706",
+       "alt": [
+        5634,
+        null
+       ]
+      },
+      {
+       "from": "GT706",
+       "to": "GT708",
+       "alt": [
+        5834,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC02",
+       "turn": "R"
+      },
+      {
+       "from": "GT708",
+       "to": "GT710",
+       "alt": [
+        6544,
+        null
+       ]
+      },
+      {
+       "from": "GT710",
+       "to": "GT730",
+       "alt": [
+        6745,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC36",
+       "turn": "L"
+      },
+      {
+       "from": "GT730",
+       "to": "GT740",
+       "alt": [
+        7676,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC36",
+       "turn": "L"
+      },
+      {
+       "from": "GT740",
+       "to": "GT742",
+       "alt": [
+        8200,
+        null
+       ]
+      },
+      {
+       "from": "GT742",
+       "to": "GT744",
+       "alt": [
+        9563,
+        null
+       ]
+      },
+      {
+       "from": "GT744",
+       "to": "GT746",
+       "alt": [
+        13614,
+        null
+       ]
+      },
+      {
+       "from": "GT746",
+       "to": "GT748",
+       "alt": [
+        15418,
+        null
+       ]
+      },
+      {
+       "from": "GT748",
+       "to": "GABEN",
+       "alt": [
+        19629,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_ASOKU2A",
+     "kind": "SID",
+     "name": "ASOKU 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 02 ZOOM B5",
+     "roles": {
+      "ASOKU": ""
+     },
+     "legs": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT704",
+       "alt": [
+        5473,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC01",
+       "turn": "L"
+      },
+      {
+       "from": "GT704",
+       "to": "GT706",
+       "alt": [
+        5634,
+        null
+       ]
+      },
+      {
+       "from": "GT706",
+       "to": "GT708",
+       "alt": [
+        5834,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC02",
+       "turn": "R"
+      },
+      {
+       "from": "GT708",
+       "to": "GT710",
+       "alt": [
+        6544,
+        null
+       ]
+      },
+      {
+       "from": "GT710",
+       "to": "GT730",
+       "alt": [
+        6745,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC36",
+       "turn": "L"
+      },
+      {
+       "from": "GT730",
+       "to": "GT732",
+       "alt": [
+        7676,
+        null
+       ]
+      },
+      {
+       "from": "GT732",
+       "to": "GT734",
+       "alt": [
+        8578,
+        null
+       ]
+      },
+      {
+       "from": "GT734",
+       "to": "GT736",
+       "alt": [
+        10483,
+        null
+       ]
+      },
+      {
+       "from": "GT736",
+       "to": "GT738",
+       "alt": [
+        15095,
+        null
+       ]
+      },
+      {
+       "from": "GT738",
+       "to": "ASOKU",
+       "alt": [
+        16498,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_MAVAL2A",
+     "kind": "SID",
+     "name": "MAVAL 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 02 ZOOM B6",
+     "roles": {
+      "MAVAL": ""
+     },
+     "legs": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT704",
+       "alt": [
+        5473,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC01",
+       "turn": "L"
+      },
+      {
+       "from": "GT704",
+       "to": "GT706",
+       "alt": [
+        5634,
+        null
+       ]
+      },
+      {
+       "from": "GT706",
+       "to": "GT708",
+       "alt": [
+        5834,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC02",
+       "turn": "R"
+      },
+      {
+       "from": "GT708",
+       "to": "GT710",
+       "alt": [
+        6544,
+        null
+       ]
+      },
+      {
+       "from": "GT710",
+       "to": "GT790",
+       "alt": [
+        6745,
+        null
+       ]
+      },
+      {
+       "from": "GT790",
+       "to": "GT776",
+       "alt": [
+        8349,
+        null
+       ]
+      },
+      {
+       "from": "GT776",
+       "to": "GT778",
+       "alt": [
+        9953,
+        null
+       ]
+      },
+      {
+       "from": "GT778",
+       "to": "GT780",
+       "alt": [
+        12760,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC37",
+       "turn": "L"
+      },
+      {
+       "from": "GT780",
+       "to": "GT782",
+       "alt": [
+        13174,
+        null
+       ]
+      },
+      {
+       "from": "GT782",
+       "to": "MAVAL",
+       "alt": [
+        18187,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_IMASO2B",
+     "kind": "SID",
+     "name": "IMASO 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 20 ZOOM B1",
+     "roles": {
+      "IMASO": ""
+     },
+     "legs": [
+      {
+       "from": "RW20",
+       "to": "GT800",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT800",
+       "to": "GT802",
+       "alt": [
+        5921,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC28",
+       "turn": "L"
+      },
+      {
+       "from": "GT802",
+       "to": "GT804",
+       "alt": [
+        6668,
+        null
+       ]
+      },
+      {
+       "from": "GT804",
+       "to": "GT805",
+       "alt": [
+        7099,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT805",
+       "to": "GT806",
+       "alt": [
+        7500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT806",
+       "to": "GT808",
+       "alt": [
+        8326,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT808",
+       "to": "GT810",
+       "alt": [
+        9077,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT810",
+       "to": "GT812",
+       "alt": [
+        9470,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT812",
+       "to": "GT814",
+       "alt": [
+        10166,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT814",
+       "to": "GT816",
+       "alt": [
+        10589,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT816",
+       "to": "GT834",
+       "alt": [
+        11153,
+        null
+       ]
+      },
+      {
+       "from": "GT834",
+       "to": "GT835",
+       "alt": [
+        15363,
+        null
+       ]
+      },
+      {
+       "from": "GT835",
+       "to": "IMASO",
+       "alt": [
+        21066,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_IMASO2D",
+     "kind": "SID",
+     "name": "IMASO 2D",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 20 ZOOM B2",
+     "roles": {
+      "IMASO": ""
+     },
+     "legs": [
+      {
+       "from": "RW20",
+       "to": "GT800",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT800",
+       "to": "GT836",
+       "alt": [
+        5921,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC33",
+       "turn": "R"
+      },
+      {
+       "from": "GT836",
+       "to": "GT838",
+       "alt": [
+        8278,
+        null
+       ]
+      },
+      {
+       "from": "GT838",
+       "to": "GT840",
+       "alt": [
+        10755,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC15",
+       "turn": "R"
+      },
+      {
+       "from": "GT840",
+       "to": "IMASO",
+       "alt": [
+        11444,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_GABEN2B",
+     "kind": "SID",
+     "name": "GABEN 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 20 ZOOM B2",
+     "roles": {
+      "GABEN": ""
+     },
+     "legs": [
+      {
+       "from": "RW20",
+       "to": "GT800",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT800",
+       "to": "GT802",
+       "alt": [
+        5921,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC28",
+       "turn": "L"
+      },
+      {
+       "from": "GT802",
+       "to": "GT804",
+       "alt": [
+        6668,
+        null
+       ]
+      },
+      {
+       "from": "GT804",
+       "to": "GT805",
+       "alt": [
+        7099,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT805",
+       "to": "GT806",
+       "alt": [
+        7500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT806",
+       "to": "GT808",
+       "alt": [
+        8326,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT808",
+       "to": "GT810",
+       "alt": [
+        9077,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT810",
+       "to": "GT812",
+       "alt": [
+        9470,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT812",
+       "to": "GT814",
+       "alt": [
+        10166,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT814",
+       "to": "GT831",
+       "alt": [
+        10589,
+        null
+       ]
+      },
+      {
+       "from": "GT831",
+       "to": "GT832",
+       "alt": [
+        15602,
+        null
+       ]
+      },
+      {
+       "from": "GT832",
+       "to": "GT833",
+       "alt": [
+        27231,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC45",
+       "turn": "R"
+      },
+      {
+       "from": "GT833",
+       "to": "GABEN",
+       "alt": [
+        27726,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_OBRAS2B",
+     "kind": "SID",
+     "name": "OBRAS 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 20 ZOOM B3",
+     "roles": {
+      "OBRAS": ""
+     },
+     "legs": [
+      {
+       "from": "RW20",
+       "to": "GT800",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT800",
+       "to": "GT818",
+       "alt": [
+        5921,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC30",
+       "turn": "L"
+      },
+      {
+       "from": "GT818",
+       "to": "GT820",
+       "alt": [
+        7081,
+        null
+       ]
+      },
+      {
+       "from": "GT820",
+       "to": "OBRAS",
+       "alt": [
+        9688,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_ENALO2B",
+     "kind": "SID",
+     "name": "ENALO 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 20 ZOOM B3",
+     "roles": {
+      "ENALO": ""
+     },
+     "legs": [
+      {
+       "from": "RW20",
+       "to": "GT800",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT800",
+       "to": "GT802",
+       "alt": [
+        5921,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC28",
+       "turn": "L"
+      },
+      {
+       "from": "GT802",
+       "to": "GT804",
+       "alt": [
+        6668,
+        null
+       ]
+      },
+      {
+       "from": "GT804",
+       "to": "GT805",
+       "alt": [
+        7099,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT805",
+       "to": "GT806",
+       "alt": [
+        7500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT806",
+       "to": "GT822",
+       "alt": [
+        8326,
+        null
+       ]
+      },
+      {
+       "from": "GT822",
+       "to": "ENALO",
+       "alt": [
+        13539,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_MAVAL2B",
+     "kind": "SID",
+     "name": "MAVAL 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 20 ZOOM B4",
+     "roles": {
+      "MAVAL": ""
+     },
+     "legs": [
+      {
+       "from": "RW20",
+       "to": "GT800",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT800",
+       "to": "GT802",
+       "alt": [
+        5921,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC28",
+       "turn": "L"
+      },
+      {
+       "from": "GT802",
+       "to": "GT804",
+       "alt": [
+        6668,
+        null
+       ]
+      },
+      {
+       "from": "GT804",
+       "to": "GT805",
+       "alt": [
+        7099,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT805",
+       "to": "GT806",
+       "alt": [
+        7500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT806",
+       "to": "GT808",
+       "alt": [
+        8326,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT808",
+       "to": "GT810",
+       "alt": [
+        9077,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT810",
+       "to": "GT826",
+       "alt": [
+        9470,
+        null
+       ]
+      },
+      {
+       "from": "GT826",
+       "to": "GT828",
+       "alt": [
+        13480,
+        null
+       ]
+      },
+      {
+       "from": "GT828",
+       "to": "MAVAL",
+       "alt": [
+        19897,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_ASOKU2B",
+     "kind": "SID",
+     "name": "ASOKU 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 20 ZOOM B4",
+     "roles": {
+      "ASOKU": ""
+     },
+     "legs": [
+      {
+       "from": "RW20",
+       "to": "GT800",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT800",
+       "to": "GT802",
+       "alt": [
+        5921,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC28",
+       "turn": "L"
+      },
+      {
+       "from": "GT802",
+       "to": "GT804",
+       "alt": [
+        6668,
+        null
+       ]
+      },
+      {
+       "from": "GT804",
+       "to": "GT805",
+       "alt": [
+        7099,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT805",
+       "to": "GT806",
+       "alt": [
+        7500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT806",
+       "to": "GT808",
+       "alt": [
+        8326,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT808",
+       "to": "GT810",
+       "alt": [
+        9077,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT810",
+       "to": "GT812",
+       "alt": [
+        9470,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT812",
+       "to": "GT830",
+       "alt": [
+        10166,
+        null
+       ]
+      },
+      {
+       "from": "GT830",
+       "to": "ASOKU",
+       "alt": [
+        15379,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "SID_TIKIS2B",
+     "kind": "SID",
+     "name": "TIKIS 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT RNAV DEP RWY 20 ZOOM B5",
+     "roles": {
+      "TIKIS": ""
+     },
+     "legs": [
+      {
+       "from": "RW20",
+       "to": "GT800",
+       "alt": [
+        4952,
+        null
+       ]
+      },
+      {
+       "from": "GT800",
+       "to": "GT802",
+       "alt": [
+        5921,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC28",
+       "turn": "L"
+      },
+      {
+       "from": "GT802",
+       "to": "GT804",
+       "alt": [
+        6668,
+        null
+       ]
+      },
+      {
+       "from": "GT804",
+       "to": "GT805",
+       "alt": [
+        7099,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT805",
+       "to": "GT806",
+       "alt": [
+        7500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT806",
+       "to": "GT808",
+       "alt": [
+        8326,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC29",
+       "turn": "L"
+      },
+      {
+       "from": "GT808",
+       "to": "GT824",
+       "alt": [
+        9077,
+        null
+       ]
+      },
+      {
+       "from": "GT824",
+       "to": "TIKIS",
+       "alt": [
+        13890,
+        null
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_KEBIS2A",
+     "kind": "STAR",
+     "name": "KEBIS 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT STAR RNAV ARRIVALS RWY 02 B",
+     "roles": {
+      "KEBIS": ""
+     },
+     "legs": [
+      {
+       "from": "KEBIS",
+       "to": "LISDO",
+       "alt": [
+        11000,
+        18000
+       ]
+      },
+      {
+       "from": "LISDO",
+       "to": "GT021",
+       "alt": [
+        10000,
+        11000
+       ]
+      },
+      {
+       "from": "GT021",
+       "to": "AUR",
+       "alt": [
+        9000,
+        10000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_MISOM2A",
+     "kind": "STAR",
+     "name": "MISOM 2A",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT STAR RNAV ARRIVALS RWY 02 B",
+     "roles": {
+      "MISOM": ""
+     },
+     "legs": [
+      {
+       "from": "MISOM",
+       "to": "EMENU",
+       "alt": [
+        12000,
+        18000
+       ]
+      },
+      {
+       "from": "EMENU",
+       "to": "SEKES",
+       "alt": [
+        11000,
+        12000
+       ]
+      },
+      {
+       "from": "SEKES",
+       "to": "GT022",
+       "alt": [
+        10000,
+        11000
+       ]
+      },
+      {
+       "from": "GT022",
+       "to": "AUR",
+       "alt": [
+        9000,
+        10000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_KEBIS2B",
+     "kind": "STAR",
+     "name": "KEBIS 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT STAR RNAV ARRIVALS RWY 20 B",
+     "roles": {
+      "KEBIS": ""
+     },
+     "legs": [
+      {
+       "from": "KEBIS",
+       "to": "BOLPO",
+       "alt": [
+        11000,
+        18000
+       ]
+      },
+      {
+       "from": "BOLPO",
+       "to": "KATAS",
+       "alt": [
+        10000,
+        11000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_OMAMA2B",
+     "kind": "STAR",
+     "name": "OMAMA 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT STAR RNAV ARRIVALS RWY 20 B",
+     "roles": {
+      "OMAMA": ""
+     },
+     "legs": [
+      {
+       "from": "OMAMA",
+       "to": "DESNI",
+       "alt": [
+        11000,
+        18000
+       ]
+      },
+      {
+       "from": "DESNI",
+       "to": "KATAS",
+       "alt": [
+        10000,
+        11000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_MISOM2B",
+     "kind": "STAR",
+     "name": "MISOM 2B",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT STAR RNAV ARRIVALS RWY 20 B",
+     "roles": {
+      "MISOM": ""
+     },
+     "legs": [
+      {
+       "from": "MISOM",
+       "to": "EMENU",
+       "alt": [
+        12000,
+        18000
+       ]
+      },
+      {
+       "from": "EMENU",
+       "to": "EPRIM",
+       "alt": [
+        11000,
+        12000
+       ]
+      },
+      {
+       "from": "EPRIM",
+       "to": "KATAS",
+       "alt": [
+        10000,
+        11000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_KAPAN2C",
+     "kind": "STAR",
+     "name": "KAPAN 2C",
+     "rwy": "02/20",
+     "fuente": "AD 2 MGGT RNP ARR RWY 02_20 B",
+     "roles": {
+      "KAPAN": ""
+     },
+     "legs": [
+      {
+       "from": "KAPAN",
+       "to": "GT522",
+       "alt": [
+        12000,
+        16000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_ENALO2C",
+     "kind": "STAR",
+     "name": "ENALO 2C",
+     "rwy": "02/20",
+     "fuente": "AD 2 MGGT RNP ARR RWY 02_20 B",
+     "roles": {
+      "ENALO": ""
+     },
+     "legs": [
+      {
+       "from": "ENALO",
+       "to": "GT544",
+       "alt": [
+        18000,
+        18000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_TIKIS2C",
+     "kind": "STAR",
+     "name": "TIKIS 2C",
+     "rwy": "02/20",
+     "fuente": "AD 2 MGGT RNP ARR RWY 02_20 B",
+     "roles": {
+      "TIKIS": ""
+     },
+     "legs": [
+      {
+       "from": "TIKIS",
+       "to": "GT555",
+       "alt": [
+        18000,
+        18000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_MAVAL2C",
+     "kind": "STAR",
+     "name": "MAVAL 2C",
+     "rwy": "02/20",
+     "fuente": "AD 2 MGGT RNP ARR RWY 02_20 B1",
+     "roles": {
+      "MAVAL": ""
+     },
+     "legs": [
+      {
+       "from": "MAVAL",
+       "to": "GT566",
+       "alt": [
+        18000,
+        18000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_IMASO2C",
+     "kind": "STAR",
+     "name": "IMASO 2C",
+     "rwy": "02/20",
+     "fuente": "AD 2 MGGT RNP ARR RWY 02_20 B1",
+     "roles": {
+      "IMASO": ""
+     },
+     "legs": [
+      {
+       "from": "IMASO",
+       "to": "GT599",
+       "alt": [
+        18000,
+        18000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_GABEN2C",
+     "kind": "STAR",
+     "name": "GABEN 2C",
+     "rwy": "02/20",
+     "fuente": "AD 2 MGGT RNP ARR RWY 02_20 B1",
+     "roles": {
+      "GABEN": ""
+     },
+     "legs": [
+      {
+       "from": "GABEN",
+       "to": "GT688",
+       "alt": [
+        16610,
+        18000
+       ]
+      },
+      {
+       "from": "GT688",
+       "to": "GT588",
+       "alt": [
+        16000,
+        16610
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "STAR_ASOKU2C",
+     "kind": "STAR",
+     "name": "ASOKU 2C",
+     "rwy": "02/20",
+     "fuente": "AD 2 MGGT RNP ARR RWY 02_20 B1",
+     "roles": {
+      "ASOKU": ""
+     },
+     "legs": [
+      {
+       "from": "ASOKU",
+       "to": "GT577",
+       "alt": [
+        18000,
+        18000
+       ]
+      }
+     ],
+     "missed": []
+    },
+    {
+     "id": "APP_RNPW02",
+     "kind": "APP",
+     "name": "RNP W RWY 02",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT IAC RNP W RWY 02 B",
+     "roles": {
+      "GT599": "IAF",
+      "GT536": "FAF",
+      "RW02": "MAPT"
+     },
+     "legs": [
+      {
+       "from": "GT599",
+       "to": "GT524",
+       "alt": [
+        16763,
+        18000
+       ]
+      },
+      {
+       "from": "GT524",
+       "to": "GT586",
+       "alt": [
+        16000,
+        16763
+       ],
+       "type": "RF",
+       "center": "GTC14",
+       "turn": "R"
+      },
+      {
+       "from": "GT586",
+       "to": "GT584",
+       "alt": [
+        11597,
+        16000
+       ]
+      },
+      {
+       "from": "GT584",
+       "to": "GT582",
+       "alt": [
+        10818,
+        11597
+       ],
+       "type": "RF",
+       "center": "GTC15",
+       "turn": "L"
+      },
+      {
+       "from": "GT582",
+       "to": "GT580",
+       "alt": [
+        8868,
+        10818
+       ]
+      },
+      {
+       "from": "GT580",
+       "to": "GT536",
+       "alt": [
+        8000,
+        8868
+       ],
+       "type": "RF",
+       "center": "GTC16",
+       "turn": "L"
+      },
+      {
+       "from": "GT536",
+       "to": "GT502",
+       "alt": [
+        5884,
+        8000
+       ],
+       "type": "RF",
+       "center": "GTC16",
+       "turn": "L"
+      },
+      {
+       "from": "GT502",
+       "to": "RW02",
+       "alt": [
+        4928,
+        5884
+       ]
+      }
+     ],
+     "missed": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4928,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT590",
+       "alt": [
+        5272,
+        null
+       ]
+      },
+      {
+       "from": "GT590",
+       "to": "GT592",
+       "alt": [
+        6903,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC18",
+       "turn": "L"
+      },
+      {
+       "from": "GT592",
+       "to": "GT533",
+       "alt": [
+        8500,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "APP_RNPX02",
+     "kind": "APP",
+     "name": "RNP X RWY 02",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT IAC RNP X RWY 02 B",
+     "roles": {
+      "GT599": "IAF",
+      "GT506": "FAF",
+      "RW02": "MAPT"
+     },
+     "legs": [
+      {
+       "from": "GT599",
+       "to": "GT524",
+       "alt": [
+        16876,
+        18000
+       ]
+      },
+      {
+       "from": "GT524",
+       "to": "GT520",
+       "alt": [
+        15913,
+        16876
+       ],
+       "type": "RF",
+       "center": "GTC07",
+       "turn": "L"
+      },
+      {
+       "from": "GT520",
+       "to": "GT518",
+       "alt": [
+        15000,
+        15913
+       ],
+       "type": "RF",
+       "center": "GTC06",
+       "turn": "R"
+      },
+      {
+       "from": "GT518",
+       "to": "GT514",
+       "alt": [
+        11000,
+        15000
+       ]
+      },
+      {
+       "from": "GT514",
+       "to": "GT512",
+       "alt": [
+        9400,
+        11000
+       ]
+      },
+      {
+       "from": "GT512",
+       "to": "GT510",
+       "alt": [
+        9000,
+        9400
+       ],
+       "type": "RF",
+       "center": "GTC05",
+       "turn": "R"
+      },
+      {
+       "from": "GT510",
+       "to": "GT508",
+       "alt": [
+        8495,
+        9000
+       ]
+      },
+      {
+       "from": "GT508",
+       "to": "GT506",
+       "alt": [
+        8400,
+        8495
+       ],
+       "type": "RF",
+       "center": "GTC04",
+       "turn": "R"
+      },
+      {
+       "from": "GT506",
+       "to": "GT504",
+       "alt": [
+        7798,
+        8400
+       ],
+       "type": "RF",
+       "center": "GTC04",
+       "turn": "R"
+      },
+      {
+       "from": "GT504",
+       "to": "GT503",
+       "alt": [
+        7043,
+        7798
+       ],
+       "type": "RF",
+       "center": "GTC03",
+       "turn": "L"
+      },
+      {
+       "from": "GT503",
+       "to": "GT502",
+       "alt": [
+        5884,
+        7043
+       ],
+       "type": "RF",
+       "center": "GTC03",
+       "turn": "L"
+      },
+      {
+       "from": "GT502",
+       "to": "RW02",
+       "alt": [
+        4928,
+        5884
+       ]
+      }
+     ],
+     "missed": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4928,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT590",
+       "alt": [
+        5272,
+        null
+       ]
+      },
+      {
+       "from": "GT590",
+       "to": "GT592",
+       "alt": [
+        6903,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC18",
+       "turn": "L"
+      },
+      {
+       "from": "GT592",
+       "to": "GT533",
+       "alt": [
+        8500,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "APP_RNPY02",
+     "kind": "APP",
+     "name": "RNP Y RWY 02",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT IAC RNP Y RWY 02 B y C",
+     "roles": {
+      "GT588": "IAF",
+      "GT577": "IAF",
+      "GT566": "IAF",
+      "GT555": "IAF",
+      "GT516": "FAF",
+      "RW02": "MAPT"
+     },
+     "legs": [
+      {
+       "from": "GT588",
+       "to": "GT538",
+       "alt": [
+        14000,
+        16000
+       ]
+      },
+      {
+       "from": "GT538",
+       "to": "GT534",
+       "alt": [
+        10606,
+        14000
+       ]
+      },
+      {
+       "from": "GT534",
+       "to": "GT532",
+       "alt": [
+        10000,
+        10606
+       ],
+       "type": "RF",
+       "center": "GTC41",
+       "turn": "R"
+      },
+      {
+       "from": "GT532",
+       "to": "GT530",
+       "alt": [
+        9439,
+        10000
+       ],
+       "type": "RF",
+       "center": "GTC08",
+       "turn": "R"
+      },
+      {
+       "from": "GT530",
+       "to": "GT528",
+       "alt": [
+        9072,
+        9439
+       ],
+       "type": "RF",
+       "center": "GTC08",
+       "turn": "R"
+      },
+      {
+       "from": "GT528",
+       "to": "GT516",
+       "alt": [
+        8400,
+        9306
+       ]
+      },
+      {
+       "from": "GT577",
+       "to": "GT554",
+       "alt": [
+        16752,
+        18000
+       ]
+      },
+      {
+       "from": "GT554",
+       "to": "GT548",
+       "alt": [
+        12000,
+        16752
+       ]
+      },
+      {
+       "from": "GT548",
+       "to": "GT532",
+       "alt": [
+        10000,
+        12000
+       ]
+      },
+      {
+       "from": "GT566",
+       "to": "GT558",
+       "alt": [
+        12000,
+        18000
+       ]
+      },
+      {
+       "from": "GT558",
+       "to": "GT542",
+       "alt": [
+        9500,
+        12000
+       ]
+      },
+      {
+       "from": "GT542",
+       "to": "GT530",
+       "alt": [
+        9171,
+        9500
+       ]
+      },
+      {
+       "from": "GT555",
+       "to": "GT574",
+       "alt": [
+        12000,
+        18000
+       ]
+      },
+      {
+       "from": "GT574",
+       "to": "GT552",
+       "alt": [
+        9500,
+        12000
+       ]
+      },
+      {
+       "from": "GT552",
+       "to": "GT550",
+       "alt": [
+        9298,
+        9500
+       ]
+      },
+      {
+       "from": "GT550",
+       "to": "GT528",
+       "alt": [
+        9157,
+        9298
+       ],
+       "type": "RF",
+       "center": "GTC11",
+       "turn": "L"
+      },
+      {
+       "from": "GT516",
+       "to": "GT504",
+       "alt": [
+        7798,
+        8400
+       ],
+       "type": "RF",
+       "center": "GTC03",
+       "turn": "L"
+      },
+      {
+       "from": "GT504",
+       "to": "GT503",
+       "alt": [
+        7043,
+        7798
+       ],
+       "type": "RF",
+       "center": "GTC03",
+       "turn": "L"
+      },
+      {
+       "from": "GT503",
+       "to": "GT502",
+       "alt": [
+        5884,
+        7043
+       ],
+       "type": "RF",
+       "center": "GTC03",
+       "turn": "L"
+      },
+      {
+       "from": "GT502",
+       "to": "RW02",
+       "alt": [
+        4928,
+        5884
+       ]
+      }
+     ],
+     "missed": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4928,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT590",
+       "alt": [
+        5272,
+        null
+       ]
+      },
+      {
+       "from": "GT590",
+       "to": "GT592",
+       "alt": [
+        6903,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC18",
+       "turn": "L"
+      },
+      {
+       "from": "GT592",
+       "to": "GT533",
+       "alt": [
+        8500,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "APP_RNPZ02",
+     "kind": "APP",
+     "name": "RNP Z RWY 02",
+     "rwy": "02",
+     "fuente": "AD 2 MGGT IAC RNP Z RWY 02 B",
+     "roles": {
+      "GT544": "IAF",
+      "GT522": "IAF",
+      "GT533": "IAF",
+      "GT526": "FAF",
+      "RW02": "MAPT"
+     },
+     "legs": [
+      {
+       "from": "GT544",
+       "to": "GT573",
+       "alt": [
+        17336,
+        18000
+       ]
+      },
+      {
+       "from": "GT573",
+       "to": "GT572",
+       "alt": [
+        16642,
+        17336
+       ],
+       "type": "RF",
+       "center": "GTC12",
+       "turn": "L"
+      },
+      {
+       "from": "GT572",
+       "to": "GT568",
+       "alt": [
+        14000,
+        16642
+       ]
+      },
+      {
+       "from": "GT568",
+       "to": "GT564",
+       "alt": [
+        11495,
+        14000
+       ],
+       "type": "RF",
+       "center": "GTC13",
+       "turn": "R"
+      },
+      {
+       "from": "GT564",
+       "to": "GT562",
+       "alt": [
+        10000,
+        11495
+       ]
+      },
+      {
+       "from": "GT562",
+       "to": "GT560",
+       "alt": [
+        8323,
+        10000
+       ]
+      },
+      {
+       "from": "GT560",
+       "to": "GT526",
+       "alt": [
+        8000,
+        8323
+       ],
+       "type": "RF",
+       "center": "GTC09",
+       "turn": "R"
+      },
+      {
+       "from": "GT522",
+       "to": "GT576",
+       "alt": [
+        9643,
+        12000
+       ]
+      },
+      {
+       "from": "GT576",
+       "to": "GT570",
+       "alt": [
+        8392,
+        9643
+       ]
+      },
+      {
+       "from": "GT570",
+       "to": "GT526",
+       "alt": [
+        8000,
+        8392
+       ]
+      },
+      {
+       "from": "GT533",
+       "to": "GT578",
+       "alt": [
+        8100,
+        8500
+       ]
+      },
+      {
+       "from": "GT578",
+       "to": "GT570",
+       "alt": [
+        8022,
+        8100
+       ],
+       "type": "RF",
+       "center": "GTC17",
+       "turn": "L"
+      },
+      {
+       "from": "GT526",
+       "to": "GT502",
+       "alt": [
+        5884,
+        8000
+       ],
+       "type": "RF",
+       "center": "GTC09",
+       "turn": "R"
+      },
+      {
+       "from": "GT502",
+       "to": "RW02",
+       "alt": [
+        4928,
+        5884
+       ]
+      }
+     ],
+     "missed": [
+      {
+       "from": "RW02",
+       "to": "GT702",
+       "alt": [
+        4928,
+        null
+       ]
+      },
+      {
+       "from": "GT702",
+       "to": "GT590",
+       "alt": [
+        5272,
+        null
+       ]
+      },
+      {
+       "from": "GT590",
+       "to": "GT592",
+       "alt": [
+        6903,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC18",
+       "turn": "L"
+      },
+      {
+       "from": "GT592",
+       "to": "GT533",
+       "alt": [
+        8500,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "APP_RNPX20",
+     "kind": "APP",
+     "name": "RNP X RWY 20",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT IAC RNP X RWY 20 B",
+     "roles": {
+      "GT577": "IAF",
+      "GT588": "IAF",
+      "GT599": "IAF",
+      "GT606": "FAF",
+      "RW20": "MAPT"
+     },
+     "legs": [
+      {
+       "from": "GT577",
+       "to": "GT554",
+       "alt": [
+        16370,
+        18000
+       ]
+      },
+      {
+       "from": "GT554",
+       "to": "GT650",
+       "alt": [
+        12000,
+        16370
+       ]
+      },
+      {
+       "from": "GT650",
+       "to": "GT548",
+       "alt": [
+        9300,
+        12000
+       ]
+      },
+      {
+       "from": "GT548",
+       "to": "GT622",
+       "alt": [
+        8847,
+        9300
+       ]
+      },
+      {
+       "from": "GT622",
+       "to": "GT620",
+       "alt": [
+        8522,
+        8847
+       ],
+       "type": "RF",
+       "center": "GTC21",
+       "turn": "L"
+      },
+      {
+       "from": "GT620",
+       "to": "GT608",
+       "alt": [
+        8189,
+        9282
+       ]
+      },
+      {
+       "from": "GT608",
+       "to": "GT606",
+       "alt": [
+        8000,
+        8465
+       ],
+       "type": "RF",
+       "center": "GTC20",
+       "turn": "R"
+      },
+      {
+       "from": "GT588",
+       "to": "GT538",
+       "alt": [
+        14000,
+        16000
+       ]
+      },
+      {
+       "from": "GT538",
+       "to": "GT620",
+       "alt": [
+        9282,
+        14000
+       ]
+      },
+      {
+       "from": "GT599",
+       "to": "GT524",
+       "alt": [
+        16807,
+        18000
+       ]
+      },
+      {
+       "from": "GT524",
+       "to": "GT520",
+       "alt": [
+        15784,
+        16807
+       ],
+       "type": "RF",
+       "center": "GTC07",
+       "turn": "L"
+      },
+      {
+       "from": "GT520",
+       "to": "GT618",
+       "alt": [
+        15159,
+        15784
+       ],
+       "type": "RF",
+       "center": "GTC06",
+       "turn": "R"
+      },
+      {
+       "from": "GT618",
+       "to": "GT614",
+       "alt": [
+        13000,
+        15159
+       ]
+      },
+      {
+       "from": "GT614",
+       "to": "GT612",
+       "alt": [
+        10000,
+        13000
+       ]
+      },
+      {
+       "from": "GT612",
+       "to": "GT610",
+       "alt": [
+        8641,
+        10000
+       ]
+      },
+      {
+       "from": "GT610",
+       "to": "GT608",
+       "alt": [
+        8302,
+        8641
+       ],
+       "type": "RF",
+       "center": "GTC20",
+       "turn": "R"
+      },
+      {
+       "from": "GT606",
+       "to": "GT602",
+       "alt": [
+        7133,
+        8000
+       ],
+       "type": "RF",
+       "center": "GTC20",
+       "turn": "R"
+      },
+      {
+       "from": "GT602",
+       "to": "RW20",
+       "alt": [
+        4992,
+        7133
+       ]
+      }
+     ],
+     "missed": [
+      {
+       "from": "RW20",
+       "to": "GT502",
+       "alt": [
+        4992,
+        null
+       ]
+      },
+      {
+       "from": "GT502",
+       "to": "GT690",
+       "alt": [
+        5675,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC09",
+       "turn": "L"
+      },
+      {
+       "from": "GT690",
+       "to": "GT692",
+       "alt": [
+        6847,
+        null
+       ]
+      },
+      {
+       "from": "GT692",
+       "to": "GT694",
+       "alt": [
+        7150,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC34",
+       "turn": "R"
+      },
+      {
+       "from": "GT694",
+       "to": "GT533",
+       "alt": [
+        8449,
+        null
+       ]
+      },
+      {
+       "from": "GT533",
+       "to": "GT696",
+       "alt": [
+        8500,
+        null
+       ]
+      },
+      {
+       "from": "GT696",
+       "to": "GT698",
+       "alt": [
+        8500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC44",
+       "turn": "L"
+      },
+      {
+       "from": "GT698",
+       "to": "GT533",
+       "alt": [
+        8500,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "APP_RNPY20",
+     "kind": "APP",
+     "name": "RNP Y RWY 20",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT IAC RNP Y RWY 20 B",
+     "roles": {
+      "GT555": "IAF",
+      "GT566": "IAF",
+      "GT616": "FAF",
+      "RW20": "MAPT"
+     },
+     "legs": [
+      {
+       "from": "GT555",
+       "to": "GT638",
+       "alt": [
+        10400,
+        18000
+       ]
+      },
+      {
+       "from": "GT638",
+       "to": "GT624",
+       "alt": [
+        9800,
+        10400
+       ],
+       "type": "RF",
+       "center": "GTC24",
+       "turn": "L"
+      },
+      {
+       "from": "GT624",
+       "to": "GT616",
+       "alt": [
+        8000,
+        9800
+       ]
+      },
+      {
+       "from": "GT566",
+       "to": "GT634",
+       "alt": [
+        16683,
+        18000
+       ]
+      },
+      {
+       "from": "GT634",
+       "to": "GT632",
+       "alt": [
+        14899,
+        16683
+       ],
+       "type": "RF",
+       "center": "GTC23",
+       "turn": "L"
+      },
+      {
+       "from": "GT632",
+       "to": "GT630",
+       "alt": [
+        12306,
+        14899
+       ]
+      },
+      {
+       "from": "GT630",
+       "to": "GT628",
+       "alt": [
+        10501,
+        12306
+       ],
+       "type": "RF",
+       "center": "GTC22",
+       "turn": "R"
+      },
+      {
+       "from": "GT628",
+       "to": "GT624",
+       "alt": [
+        9800,
+        10501
+       ]
+      },
+      {
+       "from": "GT616",
+       "to": "RW20",
+       "alt": [
+        4992,
+        8000
+       ]
+      }
+     ],
+     "missed": [
+      {
+       "from": "RW20",
+       "to": "GT502",
+       "alt": [
+        4992,
+        null
+       ]
+      },
+      {
+       "from": "GT502",
+       "to": "GT690",
+       "alt": [
+        5675,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC09",
+       "turn": "L"
+      },
+      {
+       "from": "GT690",
+       "to": "GT692",
+       "alt": [
+        6847,
+        null
+       ]
+      },
+      {
+       "from": "GT692",
+       "to": "GT694",
+       "alt": [
+        7150,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC34",
+       "turn": "R"
+      },
+      {
+       "from": "GT694",
+       "to": "GT533",
+       "alt": [
+        8449,
+        null
+       ]
+      },
+      {
+       "from": "GT533",
+       "to": "GT696",
+       "alt": [
+        8500,
+        null
+       ]
+      },
+      {
+       "from": "GT696",
+       "to": "GT698",
+       "alt": [
+        8500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC44",
+       "turn": "L"
+      },
+      {
+       "from": "GT698",
+       "to": "GT533",
+       "alt": [
+        8500,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "APP_RNPZ20",
+     "kind": "APP",
+     "name": "RNP Z RWY 20",
+     "rwy": "20",
+     "fuente": "AD 2 MGGT IAC RNP Z RWY 20 B",
+     "roles": {
+      "GT522": "IAF",
+      "GT544": "IAF",
+      "GT533": "IAF",
+      "GT626": "FAF",
+      "RW20": "MAPT"
+     },
+     "legs": [
+      {
+       "from": "GT522",
+       "to": "GT652",
+       "alt": [
+        10916,
+        12000
+       ]
+      },
+      {
+       "from": "GT652",
+       "to": "GT648",
+       "alt": [
+        10000,
+        10916
+       ],
+       "type": "RF",
+       "center": "GTC27",
+       "turn": "R"
+      },
+      {
+       "from": "GT648",
+       "to": "GT646",
+       "alt": [
+        8500,
+        10000
+       ]
+      },
+      {
+       "from": "GT646",
+       "to": "GT644",
+       "alt": [
+        8242,
+        8500
+       ]
+      },
+      {
+       "from": "GT644",
+       "to": "GT640",
+       "alt": [
+        8033,
+        8242
+       ],
+       "type": "RF",
+       "center": "GTC10",
+       "turn": "L"
+      },
+      {
+       "from": "GT640",
+       "to": "GT626",
+       "alt": [
+        8000,
+        8094
+       ],
+       "type": "RF",
+       "center": "GTC10",
+       "turn": "L"
+      },
+      {
+       "from": "GT544",
+       "to": "GT642",
+       "alt": [
+        9000,
+        18000
+       ]
+      },
+      {
+       "from": "GT642",
+       "to": "GT640",
+       "alt": [
+        8094,
+        9000
+       ]
+      },
+      {
+       "from": "GT533",
+       "to": "GT648",
+       "alt": [
+        8500,
+        8500
+       ]
+      },
+      {
+       "from": "GT626",
+       "to": "GT602",
+       "alt": [
+        7133,
+        8000
+       ],
+       "type": "RF",
+       "center": "GTC10",
+       "turn": "L"
+      },
+      {
+       "from": "GT602",
+       "to": "RW20",
+       "alt": [
+        4992,
+        7133
+       ]
+      }
+     ],
+     "missed": [
+      {
+       "from": "RW20",
+       "to": "GT502",
+       "alt": [
+        4992,
+        null
+       ]
+      },
+      {
+       "from": "GT502",
+       "to": "GT690",
+       "alt": [
+        5675,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC09",
+       "turn": "L"
+      },
+      {
+       "from": "GT690",
+       "to": "GT692",
+       "alt": [
+        6847,
+        null
+       ]
+      },
+      {
+       "from": "GT692",
+       "to": "GT694",
+       "alt": [
+        7150,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC34",
+       "turn": "R"
+      },
+      {
+       "from": "GT694",
+       "to": "GT533",
+       "alt": [
+        8449,
+        null
+       ]
+      },
+      {
+       "from": "GT533",
+       "to": "GT696",
+       "alt": [
+        8500,
+        null
+       ]
+      },
+      {
+       "from": "GT696",
+       "to": "GT698",
+       "alt": [
+        8500,
+        null
+       ],
+       "type": "RF",
+       "center": "GTC44",
+       "turn": "L"
+      },
+      {
+       "from": "GT698",
+       "to": "GT533",
+       "alt": [
+        8500,
+        null
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

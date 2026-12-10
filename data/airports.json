@@ -1,0 +1,24 @@
+{
+ "_formato": "Aeropuertos de la lista 'Aeropuertos cercanos'. ARP y elevación de AD 2.2 del eAIP.",
+ "fuente": "AD 2.2 MGGT, MSLP - eAIP Centroamérica NON AIRAC AMDT 61/26 (vigente 26 NOV 2026)",
+ "airports": [
+  {
+   "icao": "MGGT",
+   "name": "La Aurora",
+   "lat": 14.5833333,
+   "lon": -90.5275,
+   "elev_ft": 4952,
+   "arp": "143500N 0903139W",
+   "name_aip": "La Aurora"
+  },
+  {
+   "icao": "MSLP",
+   "name": "El Salvador Intl",
+   "lat": 13.4409389,
+   "lon": -89.0557528,
+   "elev_ft": 101,
+   "arp": "132627.38N 0890320.71W",
+   "name_aip": "Aeropuerto Intl San Oscar Arnulfo Romero Y Galdamez"
+  }
+ ]
+}
